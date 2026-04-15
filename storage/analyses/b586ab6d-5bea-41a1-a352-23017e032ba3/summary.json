@@ -1,0 +1,37 @@
+{
+  "id": "b586ab6d-5bea-41a1-a352-23017e032ba3",
+  "url": "https://postwidget.com/",
+  "requestedStrategy": "both",
+  "strategies": [
+    "mobile",
+    "desktop"
+  ],
+  "runsPerStrategy": 3,
+  "status": "completed",
+  "uiStatus": {
+    "code": "completed",
+    "label": "Concluida",
+    "color": "green"
+  },
+  "createdAt": "2026-04-15T16:54:50.765Z",
+  "updatedAt": "2026-04-15T16:55:51.134Z",
+  "startedAt": "2026-04-15T16:54:50.782Z",
+  "finishedAt": "2026-04-15T16:55:51.134Z",
+  "completedAt": "2026-04-15T16:55:51.134Z",
+  "durationMs": 60352,
+  "progress": {
+    "totalRuns": 6,
+    "completedRuns": 6,
+    "failedRuns": 0,
+    "cancelledRuns": 0,
+    "pendingRuns": 0,
+    "percentage": 100
+  },
+  "errorCount": 0,
+  "summary": {
+    "performanceAvg": 78.5,
+    "lcpAvgMs": 4553.69,
+    "successfulRuns": 6,
+    "failedRuns": 0
+  }
+}

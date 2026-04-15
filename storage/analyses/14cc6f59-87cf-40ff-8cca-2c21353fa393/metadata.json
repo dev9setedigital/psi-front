@@ -1,0 +1,54 @@
+{
+  "id": "14cc6f59-87cf-40ff-8cca-2c21353fa393",
+  "url": "https://example.com/",
+  "requestedStrategy": "mobile",
+  "strategies": [
+    "mobile"
+  ],
+  "runsPerStrategy": 1,
+  "delayMs": 0,
+  "status": "completed",
+  "createdAt": "2026-04-15T14:03:55.749Z",
+  "updatedAt": "2026-04-15T14:03:56.417Z",
+  "progress": {
+    "totalRuns": 1,
+    "completedRuns": 1,
+    "failedRuns": 0,
+    "pendingRuns": 0,
+    "percentage": 100
+  },
+  "runs": [
+    {
+      "id": "14cc6f59-87cf-40ff-8cca-2c21353fa393:mobile:1",
+      "strategy": "mobile",
+      "runNumber": 1,
+      "status": "completed",
+      "step": "completed",
+      "testedUrl": "https://example.com/",
+      "startedAt": "2026-04-15T14:03:56.103Z",
+      "rawResultPath": "storage/analyses/14cc6f59-87cf-40ff-8cca-2c21353fa393/raw/mobile/run-01.json",
+      "finalUrl": "https://example.com/",
+      "fetchTime": "2026-04-15T12:12:12.445Z",
+      "reportUrl": "https://pagespeed.web.dev/report?url=https%3A%2F%2Fexample.com%2F&form_factor=mobile",
+      "metrics": {
+        "performance": 61,
+        "fcpMs": 1952.01,
+        "lcpMs": 4052.01,
+        "speedIndexMs": 3324.88,
+        "tbtMs": 315,
+        "cls": 0.34,
+        "ttfbMs": 21
+      },
+      "completedAt": "2026-04-15T14:03:56.417Z"
+    }
+  ],
+  "errors": [],
+  "storage": {
+    "rootDir": "storage/analyses/14cc6f59-87cf-40ff-8cca-2c21353fa393",
+    "metadataPath": "storage/analyses/14cc6f59-87cf-40ff-8cca-2c21353fa393/metadata.json",
+    "resultsPath": "storage/analyses/14cc6f59-87cf-40ff-8cca-2c21353fa393/results.json",
+    "rawDir": "storage/analyses/14cc6f59-87cf-40ff-8cca-2c21353fa393/raw"
+  },
+  "startedAt": "2026-04-15T14:03:56.102Z",
+  "completedAt": "2026-04-15T14:03:56.417Z"
+}

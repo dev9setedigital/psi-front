@@ -1,0 +1,51 @@
+{
+  "id": "2bd382e5-0c08-4368-8e2c-e9a6b4a68ae7",
+  "url": "https://app.postwidget.com/",
+  "requestedStrategy": "mobile",
+  "strategies": [
+    "mobile"
+  ],
+  "runsPerStrategy": 1,
+  "delayMs": 0,
+  "status": "completed",
+  "createdAt": "2026-04-15T13:55:42.529Z",
+  "updatedAt": "2026-04-15T13:55:59.749Z",
+  "progress": {
+    "totalRuns": 1,
+    "completedRuns": 1,
+    "failedRuns": 0,
+    "pendingRuns": 0,
+    "percentage": 100
+  },
+  "runs": [
+    {
+      "id": "2bd382e5-0c08-4368-8e2c-e9a6b4a68ae7:mobile:1",
+      "strategy": "mobile",
+      "runNumber": 1,
+      "status": "completed",
+      "step": "completed",
+      "testedUrl": "https://app.postwidget.com/",
+      "startedAt": "2026-04-15T13:55:42.653Z",
+      "rawResultPath": "storage/analyses/2bd382e5-0c08-4368-8e2c-e9a6b4a68ae7/raw/mobile/run-01.json",
+      "finalUrl": "https://app.postwidget.com/",
+      "fetchTime": "2026-04-15T13:55:47.215Z",
+      "reportUrl": "https://pagespeed.web.dev/report?url=https%3A%2F%2Fapp.postwidget.com%2F&form_factor=mobile",
+      "metrics": {
+        "fcpMs": 7564.63,
+        "speedIndexMs": 7922.54,
+        "cls": 0,
+        "ttfbMs": 62.5
+      },
+      "completedAt": "2026-04-15T13:55:59.740Z"
+    }
+  ],
+  "errors": [],
+  "storage": {
+    "rootDir": "storage/analyses/2bd382e5-0c08-4368-8e2c-e9a6b4a68ae7",
+    "metadataPath": "storage/analyses/2bd382e5-0c08-4368-8e2c-e9a6b4a68ae7/metadata.json",
+    "resultsPath": "storage/analyses/2bd382e5-0c08-4368-8e2c-e9a6b4a68ae7/results.json",
+    "rawDir": "storage/analyses/2bd382e5-0c08-4368-8e2c-e9a6b4a68ae7/raw"
+  },
+  "startedAt": "2026-04-15T13:55:42.631Z",
+  "completedAt": "2026-04-15T13:55:59.749Z"
+}

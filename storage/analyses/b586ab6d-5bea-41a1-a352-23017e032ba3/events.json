@@ -1,0 +1,262 @@
+[
+  {
+    "type": "analysis-created",
+    "message": "Analise criada para https://postwidget.com/",
+    "at": "2026-04-15T16:54:50.773Z"
+  },
+  {
+    "type": "analysis-queued",
+    "message": "Analise enfileirada para execucao",
+    "at": "2026-04-15T16:54:50.773Z"
+  },
+  {
+    "type": "analysis-started",
+    "message": "Execucao da analise iniciada",
+    "at": "2026-04-15T16:54:50.782Z"
+  },
+  {
+    "type": "run-started",
+    "message": "Run mobile 1 iniciada",
+    "runId": "b586ab6d-5bea-41a1-a352-23017e032ba3:mobile:1",
+    "strategy": "mobile",
+    "runNumber": 1,
+    "at": "2026-04-15T16:54:50.795Z"
+  },
+  {
+    "type": "pagespeed-requested",
+    "message": "Solicitando PageSpeed para mobile 1",
+    "runId": "b586ab6d-5bea-41a1-a352-23017e032ba3:mobile:1",
+    "strategy": "mobile",
+    "runNumber": 1,
+    "at": "2026-04-15T16:54:50.795Z"
+  },
+  {
+    "type": "raw-saved",
+    "message": "Resultado bruto salvo para mobile 1",
+    "runId": "b586ab6d-5bea-41a1-a352-23017e032ba3:mobile:1",
+    "strategy": "mobile",
+    "runNumber": 1,
+    "at": "2026-04-15T16:55:16.682Z"
+  },
+  {
+    "type": "metrics-parsed",
+    "message": "Metricas processadas para mobile 1",
+    "runId": "b586ab6d-5bea-41a1-a352-23017e032ba3:mobile:1",
+    "strategy": "mobile",
+    "runNumber": 1,
+    "at": "2026-04-15T16:55:16.684Z"
+  },
+  {
+    "type": "run-completed",
+    "message": "Run mobile 1 concluida",
+    "runId": "b586ab6d-5bea-41a1-a352-23017e032ba3:mobile:1",
+    "strategy": "mobile",
+    "runNumber": 1,
+    "at": "2026-04-15T16:55:16.684Z"
+  },
+  {
+    "type": "run-started",
+    "message": "Run mobile 2 iniciada",
+    "runId": "b586ab6d-5bea-41a1-a352-23017e032ba3:mobile:2",
+    "strategy": "mobile",
+    "runNumber": 2,
+    "at": "2026-04-15T16:55:17.437Z"
+  },
+  {
+    "type": "pagespeed-requested",
+    "message": "Solicitando PageSpeed para mobile 2",
+    "runId": "b586ab6d-5bea-41a1-a352-23017e032ba3:mobile:2",
+    "strategy": "mobile",
+    "runNumber": 2,
+    "at": "2026-04-15T16:55:17.437Z"
+  },
+  {
+    "type": "raw-saved",
+    "message": "Resultado bruto salvo para mobile 2",
+    "runId": "b586ab6d-5bea-41a1-a352-23017e032ba3:mobile:2",
+    "strategy": "mobile",
+    "runNumber": 2,
+    "at": "2026-04-15T16:55:18.944Z"
+  },
+  {
+    "type": "metrics-parsed",
+    "message": "Metricas processadas para mobile 2",
+    "runId": "b586ab6d-5bea-41a1-a352-23017e032ba3:mobile:2",
+    "strategy": "mobile",
+    "runNumber": 2,
+    "at": "2026-04-15T16:55:18.947Z"
+  },
+  {
+    "type": "run-completed",
+    "message": "Run mobile 2 concluida",
+    "runId": "b586ab6d-5bea-41a1-a352-23017e032ba3:mobile:2",
+    "strategy": "mobile",
+    "runNumber": 2,
+    "at": "2026-04-15T16:55:18.948Z"
+  },
+  {
+    "type": "run-started",
+    "message": "Run mobile 3 iniciada",
+    "runId": "b586ab6d-5bea-41a1-a352-23017e032ba3:mobile:3",
+    "strategy": "mobile",
+    "runNumber": 3,
+    "at": "2026-04-15T16:55:19.719Z"
+  },
+  {
+    "type": "pagespeed-requested",
+    "message": "Solicitando PageSpeed para mobile 3",
+    "runId": "b586ab6d-5bea-41a1-a352-23017e032ba3:mobile:3",
+    "strategy": "mobile",
+    "runNumber": 3,
+    "at": "2026-04-15T16:55:19.719Z"
+  },
+  {
+    "type": "raw-saved",
+    "message": "Resultado bruto salvo para mobile 3",
+    "runId": "b586ab6d-5bea-41a1-a352-23017e032ba3:mobile:3",
+    "strategy": "mobile",
+    "runNumber": 3,
+    "at": "2026-04-15T16:55:21.076Z"
+  },
+  {
+    "type": "metrics-parsed",
+    "message": "Metricas processadas para mobile 3",
+    "runId": "b586ab6d-5bea-41a1-a352-23017e032ba3:mobile:3",
+    "strategy": "mobile",
+    "runNumber": 3,
+    "at": "2026-04-15T16:55:21.078Z"
+  },
+  {
+    "type": "run-completed",
+    "message": "Run mobile 3 concluida",
+    "runId": "b586ab6d-5bea-41a1-a352-23017e032ba3:mobile:3",
+    "strategy": "mobile",
+    "runNumber": 3,
+    "at": "2026-04-15T16:55:21.078Z"
+  },
+  {
+    "type": "run-started",
+    "message": "Run desktop 1 iniciada",
+    "runId": "b586ab6d-5bea-41a1-a352-23017e032ba3:desktop:1",
+    "strategy": "desktop",
+    "runNumber": 1,
+    "at": "2026-04-15T16:55:21.831Z"
+  },
+  {
+    "type": "pagespeed-requested",
+    "message": "Solicitando PageSpeed para desktop 1",
+    "runId": "b586ab6d-5bea-41a1-a352-23017e032ba3:desktop:1",
+    "strategy": "desktop",
+    "runNumber": 1,
+    "at": "2026-04-15T16:55:21.831Z"
+  },
+  {
+    "type": "raw-saved",
+    "message": "Resultado bruto salvo para desktop 1",
+    "runId": "b586ab6d-5bea-41a1-a352-23017e032ba3:desktop:1",
+    "strategy": "desktop",
+    "runNumber": 1,
+    "at": "2026-04-15T16:55:46.407Z"
+  },
+  {
+    "type": "metrics-parsed",
+    "message": "Metricas processadas para desktop 1",
+    "runId": "b586ab6d-5bea-41a1-a352-23017e032ba3:desktop:1",
+    "strategy": "desktop",
+    "runNumber": 1,
+    "at": "2026-04-15T16:55:46.411Z"
+  },
+  {
+    "type": "run-completed",
+    "message": "Run desktop 1 concluida",
+    "runId": "b586ab6d-5bea-41a1-a352-23017e032ba3:desktop:1",
+    "strategy": "desktop",
+    "runNumber": 1,
+    "at": "2026-04-15T16:55:46.411Z"
+  },
+  {
+    "type": "run-started",
+    "message": "Run desktop 2 iniciada",
+    "runId": "b586ab6d-5bea-41a1-a352-23017e032ba3:desktop:2",
+    "strategy": "desktop",
+    "runNumber": 2,
+    "at": "2026-04-15T16:55:47.166Z"
+  },
+  {
+    "type": "pagespeed-requested",
+    "message": "Solicitando PageSpeed para desktop 2",
+    "runId": "b586ab6d-5bea-41a1-a352-23017e032ba3:desktop:2",
+    "strategy": "desktop",
+    "runNumber": 2,
+    "at": "2026-04-15T16:55:47.166Z"
+  },
+  {
+    "type": "raw-saved",
+    "message": "Resultado bruto salvo para desktop 2",
+    "runId": "b586ab6d-5bea-41a1-a352-23017e032ba3:desktop:2",
+    "strategy": "desktop",
+    "runNumber": 2,
+    "at": "2026-04-15T16:55:48.998Z"
+  },
+  {
+    "type": "metrics-parsed",
+    "message": "Metricas processadas para desktop 2",
+    "runId": "b586ab6d-5bea-41a1-a352-23017e032ba3:desktop:2",
+    "strategy": "desktop",
+    "runNumber": 2,
+    "at": "2026-04-15T16:55:49.005Z"
+  },
+  {
+    "type": "run-completed",
+    "message": "Run desktop 2 concluida",
+    "runId": "b586ab6d-5bea-41a1-a352-23017e032ba3:desktop:2",
+    "strategy": "desktop",
+    "runNumber": 2,
+    "at": "2026-04-15T16:55:49.005Z"
+  },
+  {
+    "type": "run-started",
+    "message": "Run desktop 3 iniciada",
+    "runId": "b586ab6d-5bea-41a1-a352-23017e032ba3:desktop:3",
+    "strategy": "desktop",
+    "runNumber": 3,
+    "at": "2026-04-15T16:55:49.760Z"
+  },
+  {
+    "type": "pagespeed-requested",
+    "message": "Solicitando PageSpeed para desktop 3",
+    "runId": "b586ab6d-5bea-41a1-a352-23017e032ba3:desktop:3",
+    "strategy": "desktop",
+    "runNumber": 3,
+    "at": "2026-04-15T16:55:49.760Z"
+  },
+  {
+    "type": "raw-saved",
+    "message": "Resultado bruto salvo para desktop 3",
+    "runId": "b586ab6d-5bea-41a1-a352-23017e032ba3:desktop:3",
+    "strategy": "desktop",
+    "runNumber": 3,
+    "at": "2026-04-15T16:55:51.128Z"
+  },
+  {
+    "type": "metrics-parsed",
+    "message": "Metricas processadas para desktop 3",
+    "runId": "b586ab6d-5bea-41a1-a352-23017e032ba3:desktop:3",
+    "strategy": "desktop",
+    "runNumber": 3,
+    "at": "2026-04-15T16:55:51.132Z"
+  },
+  {
+    "type": "run-completed",
+    "message": "Run desktop 3 concluida",
+    "runId": "b586ab6d-5bea-41a1-a352-23017e032ba3:desktop:3",
+    "strategy": "desktop",
+    "runNumber": 3,
+    "at": "2026-04-15T16:55:51.132Z"
+  },
+  {
+    "type": "analysis-completed",
+    "message": "Analise concluida com sucesso",
+    "at": "2026-04-15T16:55:51.134Z"
+  }
+]

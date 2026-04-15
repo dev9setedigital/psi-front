@@ -1,0 +1,47 @@
+{
+  "analysisId": "97f6f082-20fb-4c43-b840-830990451750",
+  "status": "failed",
+  "url": "https://example.com/",
+  "requestedStrategy": "mobile",
+  "strategies": [
+    "mobile"
+  ],
+  "runsPerStrategy": 1,
+  "delayMs": 0,
+  "createdAt": "2026-04-15T13:46:07.833Z",
+  "startedAt": "2026-04-15T13:46:07.845Z",
+  "completedAt": "2026-04-15T13:46:07.991Z",
+  "progress": {
+    "totalRuns": 1,
+    "completedRuns": 0,
+    "failedRuns": 1,
+    "pendingRuns": 0,
+    "percentage": 100
+  },
+  "overall": {
+    "totalRuns": 1,
+    "successfulRuns": 0,
+    "failedRuns": 1,
+    "metrics": {}
+  },
+  "byStrategy": {
+    "mobile": null,
+    "desktop": null
+  },
+  "runs": [
+    {
+      "id": "97f6f082-20fb-4c43-b840-830990451750:mobile:1",
+      "strategy": "mobile",
+      "runNumber": 1,
+      "status": "failed",
+      "step": "failed",
+      "testedUrl": "https://example.com/",
+      "startedAt": "2026-04-15T13:46:07.855Z",
+      "error": "fetch failed",
+      "completedAt": "2026-04-15T13:46:07.988Z"
+    }
+  ],
+  "errors": [
+    "[mobile run 1] fetch failed"
+  ]
+}

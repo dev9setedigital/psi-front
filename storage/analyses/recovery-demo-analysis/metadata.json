@@ -1,0 +1,56 @@
+{
+  "id": "recovery-demo-analysis",
+  "url": "https://recover.example/",
+  "requestedStrategy": "mobile",
+  "strategies": [
+    "mobile"
+  ],
+  "runsPerStrategy": 1,
+  "delayMs": 0,
+  "status": "completed",
+  "createdAt": "2026-04-15T00:00:00.000Z",
+  "updatedAt": "2026-04-15T14:03:56.101Z",
+  "startedAt": "2026-04-15T00:00:10.000Z",
+  "progress": {
+    "totalRuns": 1,
+    "completedRuns": 1,
+    "failedRuns": 0,
+    "pendingRuns": 0,
+    "percentage": 100
+  },
+  "runs": [
+    {
+      "id": "recovery-demo-analysis:mobile:1",
+      "strategy": "mobile",
+      "runNumber": 1,
+      "status": "completed",
+      "step": "completed",
+      "testedUrl": "https://example.com/",
+      "startedAt": "2026-04-15T14:03:55.756Z",
+      "rawResultPath": "storage/analyses/recovery-demo-analysis/raw/mobile/run-01.json",
+      "finalUrl": "https://example.com/",
+      "fetchTime": "2026-04-15T12:12:12.445Z",
+      "reportUrl": "https://pagespeed.web.dev/report?url=https%3A%2F%2Fexample.com%2F&form_factor=mobile",
+      "metrics": {
+        "performance": 61,
+        "fcpMs": 1952.01,
+        "lcpMs": 4052.01,
+        "speedIndexMs": 3324.88,
+        "tbtMs": 315,
+        "cls": 0.34,
+        "ttfbMs": 21
+      },
+      "completedAt": "2026-04-15T14:03:56.098Z"
+    }
+  ],
+  "errors": [
+    "[recovery] Analise retomada apos reinicio do processo"
+  ],
+  "storage": {
+    "rootDir": "storage/analyses/recovery-demo-analysis",
+    "metadataPath": "storage/analyses/recovery-demo-analysis/metadata.json",
+    "resultsPath": "storage/analyses/recovery-demo-analysis/results.json",
+    "rawDir": "storage/analyses/recovery-demo-analysis/raw"
+  },
+  "completedAt": "2026-04-15T14:03:56.100Z"
+}

@@ -1,0 +1,151 @@
+{
+  "analysisId": "recovery-demo-analysis",
+  "status": "completed",
+  "url": "https://recover.example/",
+  "requestedStrategy": "mobile",
+  "strategies": [
+    "mobile"
+  ],
+  "runsPerStrategy": 1,
+  "delayMs": 0,
+  "createdAt": "2026-04-15T00:00:00.000Z",
+  "startedAt": "2026-04-15T00:00:10.000Z",
+  "completedAt": "2026-04-15T14:03:56.100Z",
+  "progress": {
+    "totalRuns": 1,
+    "completedRuns": 1,
+    "failedRuns": 0,
+    "pendingRuns": 0,
+    "percentage": 100
+  },
+  "overall": {
+    "totalRuns": 1,
+    "successfulRuns": 1,
+    "failedRuns": 0,
+    "metrics": {
+      "performance": {
+        "min": 61,
+        "max": 61,
+        "average": 61,
+        "median": 61
+      },
+      "fcpMs": {
+        "min": 1952.01,
+        "max": 1952.01,
+        "average": 1952.01,
+        "median": 1952.01
+      },
+      "lcpMs": {
+        "min": 4052.01,
+        "max": 4052.01,
+        "average": 4052.01,
+        "median": 4052.01
+      },
+      "tbtMs": {
+        "min": 315,
+        "max": 315,
+        "average": 315,
+        "median": 315
+      },
+      "cls": {
+        "min": 0.34,
+        "max": 0.34,
+        "average": 0.34,
+        "median": 0.34
+      },
+      "ttfbMs": {
+        "min": 21,
+        "max": 21,
+        "average": 21,
+        "median": 21
+      },
+      "speedIndexMs": {
+        "min": 3324.88,
+        "max": 3324.88,
+        "average": 3324.88,
+        "median": 3324.88
+      }
+    }
+  },
+  "byStrategy": {
+    "mobile": {
+      "strategy": "mobile",
+      "totalRuns": 1,
+      "successfulRuns": 1,
+      "failedRuns": 0,
+      "metrics": {
+        "performance": {
+          "min": 61,
+          "max": 61,
+          "average": 61,
+          "median": 61
+        },
+        "fcpMs": {
+          "min": 1952.01,
+          "max": 1952.01,
+          "average": 1952.01,
+          "median": 1952.01
+        },
+        "lcpMs": {
+          "min": 4052.01,
+          "max": 4052.01,
+          "average": 4052.01,
+          "median": 4052.01
+        },
+        "tbtMs": {
+          "min": 315,
+          "max": 315,
+          "average": 315,
+          "median": 315
+        },
+        "cls": {
+          "min": 0.34,
+          "max": 0.34,
+          "average": 0.34,
+          "median": 0.34
+        },
+        "ttfbMs": {
+          "min": 21,
+          "max": 21,
+          "average": 21,
+          "median": 21
+        },
+        "speedIndexMs": {
+          "min": 3324.88,
+          "max": 3324.88,
+          "average": 3324.88,
+          "median": 3324.88
+        }
+      }
+    },
+    "desktop": null
+  },
+  "runs": [
+    {
+      "id": "recovery-demo-analysis:mobile:1",
+      "strategy": "mobile",
+      "runNumber": 1,
+      "status": "completed",
+      "step": "completed",
+      "testedUrl": "https://example.com/",
+      "startedAt": "2026-04-15T14:03:55.756Z",
+      "rawResultPath": "storage/analyses/recovery-demo-analysis/raw/mobile/run-01.json",
+      "finalUrl": "https://example.com/",
+      "fetchTime": "2026-04-15T12:12:12.445Z",
+      "reportUrl": "https://pagespeed.web.dev/report?url=https%3A%2F%2Fexample.com%2F&form_factor=mobile",
+      "metrics": {
+        "performance": 61,
+        "fcpMs": 1952.01,
+        "lcpMs": 4052.01,
+        "speedIndexMs": 3324.88,
+        "tbtMs": 315,
+        "cls": 0.34,
+        "ttfbMs": 21
+      },
+      "completedAt": "2026-04-15T14:03:56.098Z"
+    }
+  ],
+  "errors": [
+    "[recovery] Analise retomada apos reinicio do processo"
+  ]
+}
